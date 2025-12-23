@@ -1,0 +1,638 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="./css/index.css" />
+    <link rel="stylesheet" href="./css/all.min.css" />
+    <link rel="stylesheet" href="./css/bootstrap.min.css" />
+  </head>
+  <body>
+    <!-- navbar-expand-lg -->
+  
+
+
+ <nav class="navbar navbar-expand-lg  bg-white shadow fixed-top">
+      <div class="container-fluid">
+      <div class="d-flex align-items-center">
+          <a class="navbar-brand ms-5 me-1" href="#">
+            <span class="fa-stack fa-lg d-flex justify-content-center align-items-center ">
+              <i class="fa-solid fa-circle fa-stack-2x custome"></i>
+                <i class="fa-solid fa-utensils fa-stack fa-inverse text-white logo "></i>
+              
+            </span>
+          </a>
+          <div >
+            <h1 class="fs-4 fw-bold pt-2 mb-0">What's For Dinner</h1>
+            <p class="title-p">Your daily meal inspiration</p>
+          </div>
+          </div>
+          <button
+            class="navbar-toggler "
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#navbarNavDropdown"
+            aria-controls="navbarNavDropdown"
+            aria-expanded="false"
+            aria-label="Toggle navigation"
+          >
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          <div class="collapse navbar-collapse" id="navbarNavDropdown">
+            <!-- <div> -->
+            <ul class="navbar-nav  me-5 ms-auto">
+              <li class="nav-item">
+                <a href="" class="nav-link"
+                  ><i class="fa-solid fa-bookmark  me-3"></i
+                >
+              <span class="d-inline d-lg-none">Saved Recipes</span>
+              </a>
+              </li>
+              <li class="nav-item">
+                <a href="" class="nav-link"
+                  ><i class="fa-solid fa-clock-rotate-left me-3"></i
+                >
+                 <span class="d-inline d-lg-none">Recent</span>
+              </a>
+              </li>
+              <li class="nav-item">
+                <a href="" class="nav-link">
+                  <i class="fa-solid fa-gear me-3"></i
+                >
+               <span class="d-inline d-lg-none">Settings</span>
+              </a>
+              </li>
+              <li class="nav-item">
+                <a href="" class="nav-link">
+                  <img
+                    class="resize rounded-circle  "
+                    src="./css/imges/avatar-4.jpg"
+                    alt=""
+                  />
+                   <span class="d-inline d-lg-none">Profile</span>
+                </a>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </nav>
+    <!-- section -->
+    <main class="p-5 mt-5">
+      <div class="container-one">
+        <section id="meal" class="bg-white rounded-5 shadow mt-5  ">
+          <div class="row ">
+       
+            <div class="col-lg-5 ">
+              <div class="position-relative h-100">
+                <figure class="position-relative">
+                  <img id="picture"
+                    class="object-fit-cover"
+                    src="./css/imges/photo-1568901346375-23c9450c58cd.jpeg"
+                    alt=""
+                  />
+              
+                </figure>
+                <div
+                  class="position-absolute btn btn-light over-img rounded-pill"
+                >
+                  <i class="fa-solid fa-star text-warning"></i>
+                  <span id="rate">4.4</span>
+                  <span id="review">(198 reviews)</span>
+                </div>
+                <div
+                  class="bg-white shadow row align-items-center justify-content-between text-center rounded-4 px-3 py-4 mx-3 position-absolute items-flow"
+                >
+                  <div class="clock col-4">
+                    <i class="fa-solid fa-lg fa-clock"></i>
+                    <div class="gray" >Prep Time</div>
+                    <div  class="fs-6 fw-bold">10 min</div>
+                  </div>
+                  <div class="cook col-4">
+                    <i class="fa-solid fa-fire-burner fa-lg text-danger"></i>
+                    <div class="gray">Cook Time</div>
+                    <div class="fs-6 fw-bold" >15 min</div>
+                  </div>
+                  <div class="people col-4">
+                    <i class="fa-solid fa-users fa-lg text-primary"></i>
+                    <div class="gray">Servings</div>
+                    <div class="fs-6 fw-bold">2 people</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="col-lg-7    custom-scroll">
+              <div class="right px-3 pe-5 mb-5  overflow-y-scroll overflow-x-hidden ">
+                <div class="mb-3 pt-5">
+                  <span id="level" class="btn btn-success text-success rounded-pill me-2"
+                    >Easy </span
+                  >
+                  <span id="country" class="btn btn-primary text-primary rounded-pill"
+                    >American </span
+                  >
+                </div>
+                <div class="d-flex justify-content-between">
+                  <div class="col-7 title">
+                    <h3 id="title" class="fw-bold">Classic Beef Burger </h3>
+                  </div>
+                  <div >
+                    <span class="fa-stack  fa-2x centered  ">
+                      <i class="fa-solid fa-square fa-stack-2x re-color rounded-4"></i>
+                      <i
+                        class="fa-solid fa-bookmark fa-stack-1x fa-inverse change-color "
+                      ></i>
+                    </span>
+                    <span class="fa-stack  fa-2x centered">
+                      <i
+                        class="fa-solid fa-square fa-stack-2x rounded-4 re-color"
+                      ></i>
+                      <i
+                        class="fa-solid fa-share-nodes fa-stack-1x fa-inverse change-color"
+                      ></i>
+                    </span>
+                  </div>
+                </div>
+                <p id="descripe">Juicy homemade burger with all the fixings </p>
+           
+
+
+
+                <ul class="nav mb-3 " id="pills-tab" role="tablist">
+                  <li class="nav-item" role="presentation">
+                    <button
+                      class="nav-link active"
+                      id="pills-home-tab"
+                      data-bs-toggle="pill"
+                      data-bs-target="#pills-home"
+                      type="button"
+                      role="tab"
+                      aria-controls="pills-home"
+                      aria-selected="true"
+                    >
+                      <i class="fa-solid fa-list-check"></i>
+                      Ingredients
+                    </button>
+                  </li>
+                  <li class="nav-item" role="presentation">
+                    <button
+                      class="nav-link"
+                      id="pills-profile-tab"
+                      data-bs-toggle="pill"
+                      data-bs-target="#pills-profile"
+                      type="button"
+                      role="tab"
+                      aria-controls="pills-profile"
+                      aria-selected="false"
+                    >
+                      <i class="fa-solid fa-book-open"></i>
+                      Instructions
+                    </button>
+                  </li>
+                  <li class="nav-item" role="presentation">
+                    <button
+                      class="nav-link"
+                      id="pills-contact-tab"
+                      data-bs-toggle="pill"
+                      data-bs-target="#pills-contact"
+                      type="button"
+                      role="tab"
+                      aria-controls="pills-contact"
+                      aria-selected="false"
+                    >
+                      <i class="fa-solid fa-chart-pie"></i>
+                      Nutrition
+                    </button>
+                  </li>
+                  <li class="nav-item" role="presentation">
+                    <button
+                      class="nav-link"
+                      id="pills-disabled-tab"
+                      data-bs-toggle="pill"
+                      data-bs-target="#pills-disabled"
+                      type="button"
+                      role="tab"
+                      aria-controls="pills-disabled"
+                      aria-selected="false"
+                    >
+                      <i class="fa-solid fa-lightbulb"></i>
+                      chef's Tips
+                    </button>
+                  </li>
+                </ul>
+                <div class="tab-content position-relative" id="pills-tabContent">
+                  <div
+                    class="tab-pane fade show active parent rounded-4 "
+                    id="pills-home"
+                    role="tabpanel"
+                    aria-labelledby="pills-home-tab"
+                    tabindex="0"
+                  >
+                    <div class="group-one d-flex mb-3">
+                      <div
+                        class="rounded-circle circle fw-bold d-flex justify-content-center align-items-center me-3"
+                      >
+                        1
+                      </div>
+                      <span id="ingredient1">500g ground beef (80/20)
+</span>
+                    </div>
+                    <div class="group-one d-flex mb-3">
+                      <div
+                        class="rounded-circle circle fw-bold d-flex justify-content-center align-items-center me-3"
+                      >
+                        2
+                      </div>
+                      <span id="ingredient2">4 burger buns
+</span>
+                    </div>
+                    <div class="group-three d-flex mb-3">
+                      <div
+                        class="rounded-circle circle fw-bold d-flex justify-content-center align-items-center me-3"
+                      >
+                        3
+                      </div>
+                      <span id="ingredient3">4 slices cheddar cheese
+</span>
+                    </div>
+                    <div class="group-one d-flex mb-3">
+                      <div
+                        class="rounded-circle circle fw-bold d-flex justify-content-center align-items-center me-3"
+                      >
+                        4
+                      </div>
+                      <span id="ingredient4">Lettuce leaves
+</span>
+                    </div>
+                    <div class="group-one d-flex mb-3">
+                      <div
+                        class="rounded-circle circle fw-bold d-flex justify-content-center align-items-center me-3"
+                      >
+   5
+                      </div>
+                      <span id="ingredient5">Tomato slices
+</span>
+                    </div>
+                    <div class="group-one d-flex mb-3">
+                      <div
+                        class="rounded-circle circle fw-bold d-flex justify-content-center align-items-center me-3"
+                      >
+                        6
+                      </div>
+                      <span id="ingredient6">Red onion, sliced
+</span>
+                    </div>
+                    <div class="group-one d-flex mb-3">
+                      <div
+                        class="rounded-circle circle fw-bold d-flex justify-content-center align-items-center me-3"
+                      >
+                        7
+                      </div>
+                      <span id="ingredient7">Pickles</span>
+                    </div>
+                    <div class="group-one d-flex mb-3">
+                      <div
+                        class="rounded-circle circle fw-bold d-flex justify-content-center align-items-center me-3"
+                      >
+                        8
+                      </div>
+                      <span id="ingredient8">Burger sauce or condiments
+ </span>
+                    </div>
+                   
+                  </div>
+                  <div
+                    class="tab-pane fade"
+                    id="pills-profile"
+                    role="tabpanel"
+                    aria-labelledby="pills-profile-tab"
+                    tabindex="0"
+                  >
+                     <div class="group-two d-flex mb-3">
+                      <div
+                        class=" text-white square fw-bold d-flex justify-content-center align-items-center me-3 p-4"
+                      >
+                        1
+                      </div>
+                      <span id="instruction1">Divide ground beef into 4 equal portions. Form into patties, making a small indent in the center.
+
+ </span>
+                    </div>
+  <div class="group-two d-flex mb-3">
+                      <div
+                        class=" text-white square fw-bold d-flex justify-content-center align-items-center me-3"
+                      >
+                        2
+                      </div>
+                      <span id="instruction2">Season patties generously with salt and pepper on both sides.
+
+
+
+ </span>
+                    </div>
+  <div class="group-two d-flex mb-3">
+                      <div
+                        class=" text-white square fw-bold d-flex justify-content-center align-items-center me-3"
+                      >
+                        3
+                      </div>
+                      <span id="instruction3">Heat a grill or skillet over high heat. Cook patties for 4-5 minutes per side for medium.
+
+
+ </span>
+                    </div>
+
+  <div class="group-two d-flex mb-3">
+                      <div
+                        class=" text-white square fw-bold d-flex justify-content-center align-items-center me-3"
+                      >
+                        4
+                      </div>
+                      <span id="instruction4">Add cheese slices in the last minute of cooking and cover to melt.
+
+
+
+ </span>
+                    </div>
+  <div class="group-two d-flex mb-3">
+                      <div
+                        class="text-white square fw-bold d-flex justify-content-center align-items-center me-3"
+                      >
+                        5
+                      </div>
+                      <span id="instruction5">Toast burger buns lightly on the grill or in a pan.
+
+
+
+ </span>
+                    </div>
+
+                    <div class="group-two d-flex mb-3">
+                      <div
+                        class="text-white square fw-bold d-flex justify-content-center align-items-center me-3"
+                      >
+                        6
+                      </div>
+                      <span id="instruction6">Assemble burgers with lettuce, tomato, onion, pickles, and your favorite sauce.
+
+
+
+ </span>
+                    </div>
+                  </div>
+                  <div
+                    class="tab-pane fade pb-lg-5 "
+                    id="pills-contact"
+                    role="tabpanel"
+                    aria-labelledby="pills-contact-tab"
+                    tabindex="0"
+                  >
+                    <div class="group-three row  gy-2  ">
+                      <div
+                        class=" col-lg-6  "
+                      >
+                      <div class=" p-3 rounded-3 bg-color">
+                      <div class="d-flex justify-content-between align-items-center">
+                        <div>
+                 <span class="fa-stack fa-lg ">
+  <i class="fa-solid fa-square fa-stack-2x color"></i>
+  <i class="fa-solid fa-fire fa-stack-1x fa-inverse text-color"></i>
+   
+</span>
+<span id="calories"> Calories</span>
+</div>
+  <div class="fw-bold fs-6">650 kcal</div>                     
+            </div>             
+                      
+                        
+                  
+                      </div>
+                      </div>
+                       <div
+                        class=" col-lg-6"
+                      >
+                      <div class="p-3 rounded-3 bg-color">
+                      <div class="d-flex justify-content-between align-items-center">
+                        <div>
+                 <span class="fa-stack fa-lg ">
+  <i class="fa-solid fa-square fa-stack-2x color-blue"></i>
+  <i class="fa-solid fa-dumbbell fa-stack-1x fa-inverse text-color2"></i>
+
+</span>
+<span >Protein </span>
+</div>
+  <div class="fw-bold fs-6">38g </div>                     
+            </div>             
+                      
+                        
+                  
+                      </div>
+                      </div>
+                      
+                    <span> 
+
+  </span>
+                    </div> 
+    <div class="group-three row  gy-2 "> 
+                      <div
+                        class=" col-lg-6  "
+                      >
+                      <div class=" p-3 rounded-3 bg-color">
+                      <div class="d-flex justify-content-between align-items-center">
+                        <div>
+                 <span class="fa-stack fa-lg ">
+  <i class="fa-solid fa-square fa-stack-2x color-yell"></i>
+  <i class="fa-solid fa-wheat-awn fa-stack-1x fa-inverse text-color3"></i>
+  
+</span>
+<span id="carb">Carbohydrates </span>
+</div>
+  <div class="fw-bold fs-6">42g</div>                     
+            </div>             
+                      
+                        
+                  
+                      </div>
+                      </div>
+                       <div
+                        class=" col-lg-6"
+                      >
+                      <div class="p-3 rounded-3 bg-color">
+                      <div class="d-flex justify-content-between align-items-center">
+                        <div>
+                 <span class="fa-stack fa-lg ">
+  <i class="fa-solid fa-square fa-stack-2x color-pink"></i>
+  <i class="fa-solid fa-droplet fa-stack-1x fa-inverse text-danger"></i>
+
+</span>
+<span id="fat">Fat </span>
+</div>
+  <div class="fw-bold fs-6">35g</div>                     
+            </div>             
+                      
+                        
+                  
+                      </div>
+                      </div>
+                      
+                    <span> 
+
+  </span>
+                    </div> 
+   <div class="group-three row  gy-2"> 
+                      <div
+                        class=" col-lg-6  "
+                      >
+                      <div class=" p-3 rounded-3 bg-color">
+                      <div class="d-flex justify-content-between align-items-center">
+                        <div>
+                 <span class="fa-stack fa-lg ">
+  <i class="fa-solid fa-square fa-stack-2x color-green"></i>
+  <i class="fa-solid fa-seedling fa-stack-1x fa-inverse text-success"></i>
+  
+</span>
+<span id="fiber"> Fiber</span>
+</div>
+  <div class="fw-bold fs-6">2g</div>                     
+            </div>             
+                      
+                        
+                  
+                      </div>
+                      </div>
+                       <div
+                        class=" col-lg-6"
+                      >
+                      <div class="p-3 rounded-3 bg-color">
+                      <div class="d-flex justify-content-between align-items-center">
+                        <div>
+                 <span class="fa-stack fa-lg ">
+  <i class="fa-solid fa-square fa-stack-2x color-pink2"></i>
+  <i class="fa-solid fa-cube fa-stack-1x fa-inverse text-color6"></i>
+
+</span>
+<span id="sodium"> Sodium</span>
+</div>
+  <div  class="fw-bold fs-6">920mg </div>                     
+            </div>             
+                      
+                        
+                  
+                      </div>
+                      </div>
+                      
+                    <span> 
+
+  </span>
+                    </div> 
+                  </div>
+                  <div
+                    class="tab-pane fade pb-lg-5 "
+                    id="pills-disabled"
+                    role="tabpanel"
+                    aria-labelledby="pills-disabled-tab"
+                    tabindex="0"
+                  >
+                  <div class="group-four ">
+<div class="one d-flex mb-3">
+
+ <span class="fa-stack check-mark d-flex justify-content-center align-items-center  ">
+              <i class="fa-solid fa-circle fa-stack-1x group-size"></i>
+                <i class="fa-solid fa-check fa-stack fa-inverse  "></i>
+              
+            </span>
+
+
+
+<span id="step1">Don't press down on burgers while cooking - keeps them juicy
+
+</span>
+</div>
+<div class="one d-flex mb-3">
+
+ <span class="fa-stack check-mark d-flex justify-content-center align-items-center  ">
+              <i class="fa-solid fa-circle fa-stack-1x group-size"></i>
+                <i class="fa-solid fa-check fa-stack fa-inverse  "></i>
+              
+            </span>
+
+
+
+<span id="step2">Make indent in center to prevent burger from puffing up
+
+</span>
+</div>
+<div class="one d-flex mb-3">
+
+ <span class="fa-stack check-mark d-flex justify-content-center align-items-center  ">
+              <i class="fa-solid fa-circle fa-stack-1x group-size"></i>
+                <i class="fa-solid fa-check fa-stack fa-inverse  "></i>
+              
+            </span>
+
+
+
+<span id="step3">Let patties rest for 2-3 minutes before serving
+
+</span>
+</div>
+<div class="one d-flex  ">
+
+ <span class="fa-stack check-mark d-flex justify-content-center align-items-center  ">
+              <i class="fa-solid fa-circle fa-stack-1x group-size"></i>
+                <i class="fa-solid fa-check fa-stack fa-inverse  "></i>
+              
+            </span>
+
+
+
+<span id="step4">Toast buns for better texture and flavor
+
+</span>
+</div>
+                  </div>
+
+
+
+                  </div>
+               
+                </div>
+                  
+              </div>
+              <div class="">
+   <button type="button" onclick="add()" class="btn active  px-4 ms-4  text-white rounded-3 mb-5  " data-bs-toggle="button" aria-pressed="true">
+<i class="fa-solid fa-rotate"></i>
+                    Try Another Recipe
+                   </button>
+              </div>
+             
+            </div>
+
+          </div>
+      
+        </section>
+      </div>
+    </main> 
+   
+ 
+   <img src="" alt="">
+ 
+
+
+
+
+
+
+
+
+    <script src="./js/index2.js"></script>
+    <script src="./js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>
+
+
+
+
+
+
+
